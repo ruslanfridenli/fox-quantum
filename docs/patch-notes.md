@@ -10,3 +10,4 @@
 - patch 9 — fox quantum — token vitals
 - patch 10 — fox quantum — token vitals
 - patch 11 — fox quantum — token vitals
+- patch 12 — fox quantum — token vitals

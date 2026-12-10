@@ -31,3 +31,4 @@
 - patch 30 — fox quantum — token vitals
 - patch 31 — fox quantum — token vitals
 - patch 32 — fox quantum — token vitals
+- patch 37 — fox quantum — token vitals
